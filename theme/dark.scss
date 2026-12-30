@@ -1,0 +1,27 @@
+/*-- scss:defaults --*/
+$web-font-path: false;
+$font-family-sans-serif: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+$font-family-monospace: "Cascadia Mono", Consolas, "SF Mono", Menlo, "Noto Sans Mono", monospace;
+$primary: #6cc3d5;
+$body-bg: #14191c;
+$body-color: #dfe7ea;
+$link-color: #7fd0e0;
+$sidebar-bg: #1a2124;
+$sidebar-fg: #c3d0d4;
+$sidebar-hl: #7fd0e0;
+$footer-bg: #1a2124;
+$footer-fg: #a5b6bd;
+$navbar-bg: #1a2124;
+$navbar-fg: #dfe7ea;
+$code-bg: #232c31;
+$code-color: #e6c98f;
+$code-block-bg: #1b2226;
+$pre-color: #dfe7ea;
+$input-bg: #232c31;
+$input-color: #dfe7ea;
+$input-border-color: #3c4f56;
+$table-color: #dfe7ea;
+$table-border-color: #3c4f56;
+/*-- scss:rules --*/
+:root { --am-box: #1d2529; --am-line: #3c4f56; --am-strong: #6cc3d5; --am-strong-text: #0d1417; --am-soft: #a5b6bd; --am-page: #14191c; --am-shade: rgba(210, 235, 242, 0.30); }
+blockquote { color: #c3d0d4; border-left-color: #3c4f56; }

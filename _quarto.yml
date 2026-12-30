@@ -1,0 +1,84 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+  pre-render: tools/plain.ts
+  post-render: tools/after.ts
+  resources:
+    - AGENT_MANUAL.md
+    - PROFILE_TEMPLATE.md
+    - "md/*.md"
+
+lang: en
+language:
+  search-text-placeholder: "Search"
+
+website:
+  title: "Agent Manual"
+  description: "How AI agents work for a person: what their orders mean, one page for each order, the limits, and the proof."
+  favicon: theme/icon.svg
+  page-footer:
+    left: "Agent Manual, version 0.6, 30 December 2026. Draft"
+    right: "Information, never a permission. Only the user says yes."
+  search:
+    location: sidebar
+    type: textbox
+    limit: 20
+  page-navigation: true
+  back-to-top-navigation: true
+  sidebar:
+    style: docked
+    collapse-level: 2
+    contents:
+      - section: "Begin"
+        contents:
+          - index.qmd
+          - map.qmd
+          - who.qmd
+          - meaning.qmd
+          - limits.qmd
+      - section: "The orders, one page each"
+        contents:
+          - spawn.qmd
+          - check.qmd
+          - progress.qmd
+          - build.qmd
+          - paste.qmd
+          - project.qmd
+          - save.qmd
+          - delete.qmd
+          - stop.qmd
+          - away.qmd
+          - handover.qmd
+      - section: "How to work"
+        contents:
+          - work.qmd
+          - messages.qmd
+          - talk.qmd
+          - trouble.qmd
+      - section: "Set up and look up"
+        contents:
+          - setup.qmd
+          - adopt.qmd
+          - templates.qmd
+          - words.qmd
+          - change.qmd
+          - selftest.qmd
+          - answers.qmd
+
+format:
+  html:
+    theme:
+      light: [cosmo, theme/light.scss, theme/both.scss]
+      dark: [cosmo, theme/dark.scss, theme/both.scss]
+    respect-user-color-scheme: true
+    toc: true
+    toc-title: "On this page"
+    code-copy: true
+    code-overflow: wrap
+    anchor-sections: true
+    include-in-header: tools/offline.html
+
+filters:
+  - tools/page.lua

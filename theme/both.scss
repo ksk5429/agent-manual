@@ -1,0 +1,53 @@
+/*-- scss:rules --*/
+// tables: readable on a phone, no squeezed columns
+main table { font-size: 0.95em; }
+main table td, main table th { vertical-align: top; }
+main p code, main li code { white-space: normal; overflow-wrap: anywhere; }
+main table code { white-space: normal; overflow-wrap: break-word; }
+main pre, main pre code { white-space: pre-wrap; overflow-wrap: anywhere; }
+main .cell-output-display, main .table-responsive { overflow-x: auto; }
+@media (max-width: 767px) {
+  main table { display: block; overflow-x: auto; }
+  main table { font-size: 0.88em; }
+  main table td, main table th { min-width: 6.4rem; padding-left: 0.35rem; padding-right: 0.35rem; }
+  // up to three columns nearly always fit on a phone, wider tables can be moved sideways
+  main table:not(:has(tr > :nth-child(4))) :is(td, th) { min-width: 5.9rem; overflow-wrap: anywhere; hyphens: auto; }
+  main table:not(:has(tr > :nth-child(4))) code { overflow-wrap: anywhere; }
+  h1.title { font-size: 1.7rem; }
+}
+.quarto-title-block .description { margin: 0.35rem 0 1.4rem; color: var(--am-soft); font-size: 1.08rem; line-height: 1.45; }
+.quarto-title-meta { display: none; }
+// the map
+.am-map { margin: 1.5rem 0 2rem; display: grid; gap: 0.35rem; }
+.am-map p { margin: 0; }
+.am-box { border: 1px solid var(--am-line); background: var(--am-box); border-radius: 8px; padding: 0.6rem 0.9rem; }
+.am-box b { color: var(--am-strong); }
+.am-box.am-first { background: var(--am-strong); border-color: var(--am-strong); color: var(--am-strong-text); }
+.am-box.am-first b { color: var(--am-strong-text); }
+.am-box small { display: block; color: var(--am-soft); font-size: 0.86rem; line-height: 1.35; }
+.am-box.am-first small { color: var(--am-strong-text); }
+.am-arrow { text-align: center; color: var(--am-soft); font-size: 0.86rem; line-height: 1.5; }
+.am-row { display: grid; gap: 0.6rem; grid-template-columns: 1fr auto 1fr; align-items: center; }
+.am-row .am-arrow { max-width: 9rem; }
+.am-side { display: grid; gap: 0.6rem; grid-template-columns: 1fr 15rem; }
+.am-team { display: grid; gap: 0.35rem; border: 1px dashed var(--am-line); border-radius: 10px; padding: 0.7rem; }
+.am-label { color: var(--am-soft); font-size: 0.86rem; }
+.am-monitor { display: flex; flex-direction: column; justify-content: center; border-style: dashed; }
+.am-places { display: grid; gap: 0.6rem; grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 767px) {
+  .am-side, .am-row, .am-places { grid-template-columns: 1fr; }
+  .am-row .am-arrow { max-width: none; }
+}
+.am-plain { margin-top: 2.5rem; padding-top: 0.8rem; border-top: 1px solid var(--am-line); color: var(--am-soft); font-size: 0.9rem; }
+.nav-footer { font-size: 0.88rem; }
+
+// the path above the title: the page itself must be readable in both modes
+.quarto-page-breadcrumbs .breadcrumb-item.active, .quarto-page-breadcrumbs .breadcrumb-item:last-child, .quarto-page-breadcrumbs .breadcrumb-item:last-child a { color: var(--am-soft) !important; }
+@media (max-width: 767px) {
+  // the bar on the phone shows only the page, the chapter stands in the menu
+  .quarto-secondary-nav .breadcrumb-item:first-child:not(:last-child) { display: none; }
+  .quarto-secondary-nav .breadcrumb-item::before { display: none; }
+  // a shadow at the right edge shows that a wide table goes on
+  main table:has(tr > :nth-child(4)) { background: linear-gradient(to right, transparent, var(--am-page) 70%) right / 2.2rem 100% no-repeat local, linear-gradient(to left, var(--am-shade), transparent) right / 0.9rem 100% no-repeat scroll; }
+  main table:has(tr > :nth-child(4)) :is(td, th) { background: transparent; }
+}

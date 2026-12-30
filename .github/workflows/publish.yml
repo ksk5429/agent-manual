@@ -1,0 +1,52 @@
+# Builds the manual and puts it on GitHub Pages after each change on main.
+# Once by hand before the first run: Settings, Pages, Source "GitHub Actions".
+name: Publish the Agent Manual
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  # This part runs the building programs. It may only read.
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: 1.11.10
+      # The address is needed for the page "This page doesn't exist".
+      - env:
+          OWNER: ${{ github.repository_owner }}
+          NAME: ${{ github.event.repository.name }}
+        run: |
+          printf 'website:\n  site-url: "https://%s.github.io/%s"\n' "$OWNER" "$NAME" > _quarto-pages.yml
+      # Rendering checks every link between the pages. A broken one stops here, and the old site stays online.
+      - run: quarto render --profile pages
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+  # This part only puts the finished pages online.
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deploy

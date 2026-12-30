@@ -1,0 +1,10 @@
+<script>
+// Opened by double-click there is no server: browsers then refuse some script files and the list for the search. offline.js holds both.
+if (location.protocol === "file:") {
+  document.write('<script defer src="offline.js"><\/script>');
+  const real = window.fetch;
+  window.fetch = (url, how) => String(url).includes("search.json") && window.searchIndex
+    ? Promise.resolve(new Response(JSON.stringify(window.searchIndex), { status: 200, headers: { "Content-Type": "application/json" } }))
+    : real(url, how);
+}
+</script>

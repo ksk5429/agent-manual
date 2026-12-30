@@ -1,0 +1,19 @@
+THE PERSON        says the goal, gives every yes, opens the result, accepts it
+   |  goal and yes           ^  result and one question
+   v                         |
+COORDINATOR       the main chat they talk to: writes the order down, says it back,
+                  opens 00, compares the result with their words
+   |  order with the roster  ^  what passed
+   v                         |
+ORCHESTRATOR 00   opens the others, gives out the jobs, joins what passed
+   |  jobs                   ^  finished steps
+   v                         |
+MAKERS 01A 02A ..  -- fixed version -->  REVIEWERS 01B 02B ..
+one job each       <- passed or failed -  test what they didn't build
+
+MONITOR M         watches all windows on the PC, tells 00 what looks wrong, changes nothing
+
+00 saves after every finished step into the project's room, and reads it back:
+  private Google Drive  START HERE, documents, results
+  private GitHub        text, code, status, decisions
+only on the PC          keys, closed folders, raw data, raw logs

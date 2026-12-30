@@ -1,0 +1,8 @@
+---
+title: "This page doesn't exist"
+description: "The address is wrong, or the page has moved."
+---
+
+Look for it with the search field on the left, or start at [Start here](index.qmd).
+
+**Are you an AI?** Read `llms.txt` on this site, the list of all pages. Don't guess what stood on the missing page, and tell the user that you couldn't open it.

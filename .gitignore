@@ -1,0 +1,16 @@
+/.quarto/
+/_site/
+/_quarto-pages.yml
+**/*.quarto_ipynb
+/agent-manual-offline.zip
+# private: never in a repository that may be public
+PROFILE*.md
+!PROFILE_TEMPLATE.md
+PRIVATE_PAGES*
+BLUEPRINT*
+HISTORY*
+AGENT_MANUAL_*
+.env*
+credentials*
+*.key
+*.pem
