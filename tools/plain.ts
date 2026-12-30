@@ -67,7 +67,7 @@ for (const s of sections) {
     const p = byName.get(file.replace(".qmd", ""))!;
     if (!single.includes(p)) continue;
     n++;
-    list += `${n}. [${p.title}](#${n}-${slug(p.title)}): ${p.about} (${size(p.body)})\n`;
+    list += `${n}. [${p.title}](#${n}-${slug(p.title)}): ${p.about} (\`md/${p.name}.md\`, ${size(p.body)})\n`;
   }
 }
 n = 0;
@@ -77,7 +77,8 @@ for (const p of single) {
   const body = p.body.replace(link, (_a, name, h) => name === "answers" ? "](md/answers.md)" : `](${h ?? `#${num.get(name)}-${slug(byName.get(name)!.title)}`})`);
   all += `\n\n---\n\n# ${n}. ${p.title}\n\n${body}\n`;
 }
+const end = "End of the Agent Manual";
 const whole = (total: string) =>
-  `# Agent Manual\n\n${version}. The whole manual in one file, ${single.length} chapters. Read the chapters "Start here", "The map", "Who you work for", "What the user means", "Limits" and "How to talk to the user" first, then the chapter for the order you got. Everything together is ${total}.\n${list}${all}`;
+  `# Agent Manual\n\n${version}. The whole manual in one file, ${single.length} chapters. Read the chapters "Start here", "The map", "Who you work for", "What the user means", "Limits" and "How to talk to the user" first, then the chapter for the order you got. Everything together is ${total}.\n\n**Is your copy complete?** It has all ${single.length} chapters of the list below, and its last line is "${end}". Some web readers stop in the middle without a word. Then read on from where yours stopped, or open the missing pages beside this file, their names stand in the list. Only if neither works, tell the user what is missing and ask for an upload of this file. Don't start an order while its chapter is missing.\n${list}${all}\n\n---\n\n${end}\n`;
 Deno.writeTextFileSync("AGENT_MANUAL.md", whole(size(whole("about 00,000 tokens"))));
 console.log(`plain copies: ${pages.length} pages, ${version}`);

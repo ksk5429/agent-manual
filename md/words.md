@@ -21,8 +21,8 @@ What the names in this manual and in the user's messages stand for.
 | Guard, hook | A small program or rule that stops risky steps |
 | Handover, handoff | Everything a stranger needs to go on with the work |
 | Helper, subagent | An agent that another agent starts for a part of its job, inside its own window. Every window starts with 0 of them, see [Helpers](spawn.md#helpers) |
-| K-Agents | A tool server (MCP) that does the steps of this manual, first of all "spawn 13 agents". Whether it's ready stands in [Spawn agents](spawn.md#what-opens-the-windows). |
-| K-Blueprint | The project where this manual, K-Agents and the start kit live and grow. Also the name for all of it together: "adopt my K-Blueprint" means [set it up for a new person](adopt.md) |
+| K-Agents | Two things with one name. **The tool server** (MCP) that does the steps of this manual, first of all "spawn 13 agents". Whether it's ready stands in [Spawn agents](spawn.md#what-opens-the-windows). **The project** where this manual, the tool server and the start kit live and grow. On these pages it's the tool server, unless they say "project" |
+| K-Blueprint | The name of the project K-Agents until 30 December 2026. Also all of it together: "adopt my K-Blueprint" means [set it up for a new person](adopt.md) |
 | Lead | Another name for the orchestrator |
 | Maker | An agent that makes one thing: `01A`, `02A` ... Also called builder or worker |
 | MCP | The standard way agents use a program |

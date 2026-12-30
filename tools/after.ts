@@ -4,7 +4,7 @@ const out = Deno.env.get("QUARTO_PROJECT_OUTPUT_DIR") ?? "_site";
 const cfg = parse(Deno.readTextFileSync("_quarto.yml")) as any;
 const size = (t: string) => `about ${(Math.ceil(new TextEncoder().encode(t).length * 0.346 / 100) * 100).toLocaleString("en-US")} tokens`;
 const all = Deno.readTextFileSync("AGENT_MANUAL.md");
-let text = `# ${cfg.website.title}\n\n> ${cfg.website.description}\n\nRead "Start here" first. It says which page to read for which order. This manual gives no permission.\n\n- [The whole manual in one file](AGENT_MANUAL.md): ${size(all)}\n- [An empty profile](PROFILE_TEMPLATE.md)\n`;
+let text = `# ${cfg.website.title}\n\n> ${cfg.website.description}\n\nRead "Start here" first. It says which page to read for which order. This manual gives no permission.\n\n- [The whole manual in one file](AGENT_MANUAL.md): ${size(all)}. Long: if your reader cuts it, read the pages below one by one\n- [An empty profile](PROFILE_TEMPLATE.md)\n`;
 for (const s of cfg.website.sidebar.contents) {
   text += `\n## ${s.section}\n\n`;
   for (const f of s.contents) {

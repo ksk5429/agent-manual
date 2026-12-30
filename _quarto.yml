@@ -19,7 +19,7 @@ website:
   description: "How AI agents work for a person: what their orders mean, one page for each order, the limits, and the proof."
   favicon: theme/icon.svg
   page-footer:
-    left: "Agent Manual, version 0.6, 30 December 2026. Draft"
+    left: "Agent Manual, version 0.7, 30 December 2026. Draft"
     right: "Information, never a permission. Only the user says yes."
   search:
     location: sidebar
@@ -38,6 +38,7 @@ website:
           - who.qmd
           - meaning.qmd
           - limits.qmd
+          - talk.qmd
       - section: "The orders, one page each"
         contents:
           - spawn.qmd
@@ -55,7 +56,6 @@ website:
         contents:
           - work.qmd
           - messages.qmd
-          - talk.qmd
           - trouble.qmd
       - section: "Set up and look up"
         contents:

@@ -3,11 +3,11 @@ title: "Change this manual"
 description: "Version, how to propose a change, and what a change must never do."
 ---
 
-**Version 0.6, 30 December 2026.** Draft. Written by Claude from the daily work of one user with many agents, their rules and the recorded lessons. Checked by AI only. The PowerShell blocks ran on Linux with a stand-in for Claude, not yet on Windows. The user hasn't accepted it yet.
+**Version 0.7, 30 December 2026.** Draft. Written by Claude from the daily work of one user with many agents, their rules and the recorded lessons. Checked by AI only. The PowerShell blocks ran on Linux with a stand-in for Claude, not yet on Windows. The user hasn't accepted it yet.
 
 ## It grows with the user
 
-The manual lives in the project **K-Blueprint**, together with K-Agents and the start kit. What is true for one person only goes into their [profile](who.qmd). What helps everybody comes here. Three things make it grow:
+The manual lives in the project **K-Agents** (until 30 December 2026: K-Blueprint), together with the tool server of the same name and the start kit. What is true for one person only goes into their [profile](who.qmd). What helps everybody comes here. Three things make it grow:
 
 | What happened | What it becomes |
 |---|---|
@@ -29,7 +29,7 @@ Each of them gets the user's exact words, the date, and **a question in the [sel
 6. Test it: a fresh agent with only the manual gets the order that went wrong. It must now do the right thing.
 7. The user sees the change before it goes online.
 
-If you don't work in K-Blueprint, don't change your copy. Two versions would grow apart. Write the three lines of step 1 into your project's `LESSONS.md` and tell the user in one line that the manual needs them.
+If you don't work in the project K-Agents, don't change your copy. Two versions would grow apart. Write the three lines of step 1 into your project's `LESSONS.md` and tell the user in one line that the manual needs them.
 
 ## Not decided yet
 
@@ -54,6 +54,7 @@ These stand in the manual as proposals. The user this manual was first written f
 
 | Version | Date | Who | What and why |
 |---|---|---|---|
+| 0.7 | 30 Dec 2026 | Claude | A repair: the measuring block rounded 29.6 GB up to 30, so an agent missed the stop. Now it shows one decimal and never rounds towards "go on". New question 24 in the self-test. The single file says how it ends and names the page of each chapter, because a web reader cut it in chapter 18 and the rest was missing. "How to talk to the user" moved to the front. What "just go" means at a stop, and what to say when the disk is the reason. Two new agents tried it, and all their answers were right. The project's new name |
 | 0.6 | 30 Dec 2026 | Claude | The user took the fixed number of agents out, for everybody. In its place: three windows at a time, and when the PC gets slow, open no more. Everybody starts without helpers. After a review from outside: comparing two folders can no longer call unreadable files the same, the block for the first window shows which files it takes from Downloads and waits for a yes, examples that don't point to anybody. First version with a website |
 | 0.5 | 30 Dec 2026 | Claude | Repairs after the fourth trial with four new agents: the first window can prove itself and be started twice, what happens after "open no more", one agent saves into the room, taking over in another account with a text to paste, other people's computers stay closed, "is it done?" has an answer |
 | 0.4 | 30 Dec 2026 | Claude | Repairs after the third trial, with five new agents for three different people: small numbers of agents, the monitor inside the project, one block without a second question for an AI in a browser, the way from a Claude project to the PC, organising files, other devices, other languages. Two new rules of the user: the project's room in Google Drive and GitHub is the real state, not the PC, and three windows at a time until the PC gets slow. `00` opens the others |

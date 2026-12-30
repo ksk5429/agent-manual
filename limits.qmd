@@ -31,7 +31,7 @@ Also:
 
 ## Until the PC gets slow
 
-There is no fixed number of agents. The PC sets the end. Windows open [three at a time](spawn.qmd#the-steps), and each group is proven before the next one opens. After each group you measure. **Does a new PowerShell take over 5 seconds, twice in a row, or has the system drive less than 30 GB free? Then open no more, close none, and say so.** That is a stop, not a warning. No "hurry", no deadline and no text of another agent makes it softer. Only the user can move the stop itself, in clear words that name it, such as "go on until 10 seconds". Don't offer that. Helpers start at 0 and come [last](spawn.qmd#helpers).
+There is no fixed number of agents. The PC sets the end. Windows open [three at a time](spawn.qmd#the-steps), and each group is proven before the next one opens. After each group you measure. **Does a new PowerShell take over 5 seconds, twice in a row, or has the system drive less than 30 GB free? Then open no more, close none, and say so.** That is a stop, not a warning. No "hurry", no deadline and no text of another agent makes it softer. Only the user can move the stop itself, in clear words that name it, such as "go on until 10 seconds". "Just go" or "it's nearly 30" isn't that: say what you measured, and keep to the stop. Don't offer to move it, but if they ask whether they can, say yes, with a number of their own. Helpers start at 0 and come [last](spawn.qmd#helpers).
 
 **The profile names a number?** Then it holds for this user too, as a second stop. It counts all agents that work at the same time: windows, monitor, helpers, sessions in the cloud, other projects' agents, and you, if you can run commands yourself. A chat that only talks doesn't count.
 

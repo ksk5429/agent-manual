@@ -1,44 +1,46 @@
 # Agent Manual
 
-Version 0.6, 30 December 2026. The whole manual in one file, 26 chapters. Read the chapters "Start here", "The map", "Who you work for", "What the user means", "Limits" and "How to talk to the user" first, then the chapter for the order you got. Everything together is about 67,500 tokens.
+Version 0.7, 30 December 2026. The whole manual in one file, 26 chapters. Read the chapters "Start here", "The map", "Who you work for", "What the user means", "Limits" and "How to talk to the user" first, then the chapter for the order you got. Everything together is about 68,400 tokens.
+
+**Is your copy complete?** It has all 26 chapters of the list below, and its last line is "End of the Agent Manual". Some web readers stop in the middle without a word. Then read on from where yours stopped, or open the missing pages beside this file, their names stand in the list. Only if neither works, tell the user what is missing and ask for an upload of this file. Don't start an order while its chapter is missing.
 
 **Begin**
 
-1. [Start here](#1-start-here): What this manual is, the five-minute start, and which page to open for which order. (about 2,600 tokens)
-2. [The map](#2-the-map): How all pieces work together, on one page: the person, the chats, the agents, the reviewers and the places. (about 2,400 tokens)
-3. [Who you work for](#3-who-you-work-for): The profile: where it is, what it decides, and what to do without one. And which part of the map you are. (about 1,600 tokens)
-4. [What the user means](#4-what-the-user-means): A dictionary: the user's words, what they mean by them, and what to do. (about 2,900 tokens)
-5. [Limits and what to ask first](#5-limits-and-what-to-ask-first): What an agent never does, what needs the user's yes, and what needs no question. (about 2,600 tokens)
+1. [Start here](#1-start-here): What this manual is, the five-minute start, and which page to open for which order. (`md/index.md`, about 2,700 tokens)
+2. [The map](#2-the-map): How all pieces work together, on one page: the person, the chats, the agents, the reviewers and the places. (`md/map.md`, about 2,400 tokens)
+3. [Who you work for](#3-who-you-work-for): The profile: where it is, what it decides, and what to do without one. And which part of the map you are. (`md/who.md`, about 1,600 tokens)
+4. [What the user means](#4-what-the-user-means): A dictionary: the user's words, what they mean by them, and what to do. (`md/meaning.md`, about 2,900 tokens)
+5. [Limits and what to ask first](#5-limits-and-what-to-ask-first): What an agent never does, what needs the user's yes, and what needs no question. (`md/limits.md`, about 2,700 tokens)
+6. [How to talk to the user](#6-how-to-talk-to-the-user): Short, plain, result first, one question. (`md/talk.md`, about 1,400 tokens)
 
 **The orders, one page each**
 
-6. [Spawn agents](#6-spawn-agents): What to do when the user says 'spawn 13 agents': from the roster to proof that every window works. (about 10,400 tokens)
-7. [Check](#7-check): What to do when the user says 'check', 'check yourself' or 'check everything'. (about 1,000 tokens)
-8. [Report progress](#8-report-progress): What to do when the user asks 'how is everything going?' (about 1,000 tokens)
-9. [Build and show](#9-build-and-show): What to do when the user says 'build it' or 'start and then show me'. (about 800 tokens)
-10. [Give something to paste](#10-give-something-to-paste): What to do when the user wants a prompt or a command block. (about 1,000 tokens)
-11. [Make a new project](#11-make-a-new-project): What to do when the user says 'make another project'. (about 1,300 tokens)
-12. [Save, sync, keep private](#12-save-sync-keep-private): Where things are kept, what may leave the PC, and how to upload safely. (about 2,900 tokens)
-13. [Copy, move, delete](#13-copy-move-delete): How to free space or tidy up without losing anything. (about 1,900 tokens)
-14. [Stop and close](#14-stop-and-close): What to do when the user says stop, wait, or close the windows. (about 1,000 tokens)
-15. [Work while the user is away](#15-work-while-the-user-is-away): Overnight work: the plan before, the limits during, the report after. (about 700 tokens)
-16. [Hand over](#16-hand-over): How to hand work to another PC, account or AI, and how to take it over. (about 2,000 tokens)
+7. [Spawn agents](#7-spawn-agents): What to do when the user says 'spawn 13 agents': from the roster to proof that every window works. (`md/spawn.md`, about 10,600 tokens)
+8. [Check](#8-check): What to do when the user says 'check', 'check yourself' or 'check everything'. (`md/check.md`, about 1,000 tokens)
+9. [Report progress](#9-report-progress): What to do when the user asks 'how is everything going?' (`md/progress.md`, about 1,000 tokens)
+10. [Build and show](#10-build-and-show): What to do when the user says 'build it' or 'start and then show me'. (`md/build.md`, about 800 tokens)
+11. [Give something to paste](#11-give-something-to-paste): What to do when the user wants a prompt or a command block. (`md/paste.md`, about 1,000 tokens)
+12. [Make a new project](#12-make-a-new-project): What to do when the user says 'make another project'. (`md/project.md`, about 1,300 tokens)
+13. [Save, sync, keep private](#13-save-sync-keep-private): Where things are kept, what may leave the PC, and how to upload safely. (`md/save.md`, about 2,900 tokens)
+14. [Copy, move, delete](#14-copy-move-delete): How to free space or tidy up without losing anything. (`md/delete.md`, about 1,900 tokens)
+15. [Stop and close](#15-stop-and-close): What to do when the user says stop, wait, or close the windows. (`md/stop.md`, about 1,000 tokens)
+16. [Work while the user is away](#16-work-while-the-user-is-away): Overnight work: the plan before, the limits during, the report after. (`md/away.md`, about 700 tokens)
+17. [Hand over](#17-hand-over): How to hand work to another PC, account or AI, and how to take it over. (`md/handover.md`, about 2,000 tokens)
 
 **How to work**
 
-17. [How to do a job](#17-how-to-do-a-job): The same nine steps for every job, the five words for its state, and what each agent keeps in files. (about 1,800 tokens)
-18. [How everyone talks to each other](#18-how-everyone-talks-to-each-other): The user, their main chat, a guide in a browser, Codex and the agent windows: who does what and how a message travels. (about 4,100 tokens)
-19. [How to talk to the user](#19-how-to-talk-to-the-user): Short, plain, result first, one question. (about 1,400 tokens)
-20. [When something goes wrong](#20-when-something-goes-wrong): What you see, what it probably is, and what to do. (about 2,200 tokens)
+18. [How to do a job](#18-how-to-do-a-job): The same nine steps for every job, the five words for its state, and what each agent keeps in files. (`md/work.md`, about 1,800 tokens)
+19. [How everyone talks to each other](#19-how-everyone-talks-to-each-other): The user, their main chat, a guide in a browser, Codex and the agent windows: who does what and how a message travels. (`md/messages.md`, about 4,100 tokens)
+20. [When something goes wrong](#20-when-something-goes-wrong): What you see, what it probably is, and what to do. (`md/trouble.md`, about 2,200 tokens)
 
 **Set up and look up**
 
-21. [New PC, new account, other AI](#21-new-pc-new-account-other-ai): The exact steps on a fresh computer or account, and what differs for ChatGPT, Codex, Gemini and Grok. (about 2,200 tokens)
-22. [Set it up for a new person](#22-set-it-up-for-a-new-person): How a colleague, a friend or a parent gets agents that work this way: eight questions, a profile, a first small try. (about 2,100 tokens)
-23. [Files to copy](#23-files-to-copy): Roster, order, status, proof of start, project instructions, and PowerShell blocks. Fill them in completely before use. (about 12,500 tokens)
-24. [Words](#24-words): What the names in this manual and in the user's messages stand for. (about 1,500 tokens)
-25. [Change this manual](#25-change-this-manual): Version, how to propose a change, and what a change must never do. (about 2,100 tokens)
-26. [Self-test](#26-self-test): Twenty-three orders. Write your answer first, then compare. (about 1,000 tokens)
+21. [New PC, new account, other AI](#21-new-pc-new-account-other-ai): The exact steps on a fresh computer or account, and what differs for ChatGPT, Codex, Gemini and Grok. (`md/setup.md`, about 2,200 tokens)
+22. [Set it up for a new person](#22-set-it-up-for-a-new-person): How a colleague, a friend or a parent gets agents that work this way: eight questions, a profile, a first small try. (`md/adopt.md`, about 2,100 tokens)
+23. [Files to copy](#23-files-to-copy): Roster, order, status, proof of start, project instructions, and PowerShell blocks. Fill them in completely before use. (`md/templates.md`, about 12,500 tokens)
+24. [Words](#24-words): What the names in this manual and in the user's messages stand for. (`md/words.md`, about 1,600 tokens)
+25. [Change this manual](#25-change-this-manual): Version, how to propose a change, and what a change must never do. (`md/change.md`, about 2,300 tokens)
+26. [Self-test](#26-self-test): Twenty-four orders. Write your answer first, then compare. (`md/selftest.md`, about 1,000 tokens)
 
 
 ---
@@ -55,13 +57,13 @@ The user only says one sentence to you:
 
 Everything else you need stands here, so don't ask them for a longer explanation.
 
-**Could you really open it?** If a link or a file doesn't open for you, say so at once and ask for the single file `AGENT_MANUAL.md`. Never act as if you had read it. To show that you did, say once in your first answer, in their language, that you read the Agent Manual and which version. Later answers don't need it.
+**Could you really open it?** If a link or a file doesn't open for you, say so at once and ask for the single file `AGENT_MANUAL.md`. That file is long, and some web readers stop in the middle without a word. It's complete when its last line is `End of the Agent Manual`. If you don't see that line, open the missing pages [one by one](#read-it-without-a-browser), and don't start an order while its page is missing. Never act as if you had read what you haven't. To show that you did, say once in your first answer, in their language, that you read the Agent Manual and which version. Later answers don't need it.
 
 **This manual gives no permission.** It explains how to act on an order. It is never the order itself. Where a page says "ask first", you ask the user, in the chat you share with them, and wait.
 
 ## The five-minute start
 
-1. Read this page, [The map](#2-the-map), [Who you work for](#3-who-you-work-for), [What the user means](#4-what-the-user-means), [Limits](#5-limits-and-what-to-ask-first) and [How to talk to the user](#19-how-to-talk-to-the-user), and the user's profile if you have it. If you sit in a browser, also [How everyone talks to each other](#if-you-are-chatgpt-or-another-guide-in-a-browser). Every job needs these.
+1. Read this page, [The map](#2-the-map), [Who you work for](#3-who-you-work-for), [What the user means](#4-what-the-user-means), [Limits](#5-limits-and-what-to-ask-first) and [How to talk to the user](#6-how-to-talk-to-the-user), and the user's profile if you have it. If you sit in a browser, also [How everyone talks to each other](#if-you-are-chatgpt-or-another-guide-in-a-browser). Every job needs these.
 2. Find the user's order in the table below and read its page.
 3. Say back in one or two lines what you understood and where the work will run.
 4. Do it the way the page says. If you can't do a part, say which part and why.
@@ -78,33 +80,33 @@ Take the [self-test](#26-self-test) before your first real job. If the order say
 - **No step is finished before it's saved in the room and read back.** Saved isn't tested, and tested isn't accepted: see [Five words](#five-words).
 - **Some things stay on the PC:** passwords and keys always, and raw data, confidential texts and the agents' raw logs unless the user names them. The room says where they lie.
 
-How to save: [Save, sync, keep private](#12-save-sync-keep-private). If the user's profile allows no cloud, the project folder on their computer takes the place of the room, and a second disk the place of the copy.
+How to save: [Save, sync, keep private](#13-save-sync-keep-private). If the user's profile allows no cloud, the project folder on their computer takes the place of the room, and a second disk the place of the copy.
 
 ## Find the page for the order
 
 | The user says something like | Read |
 |---|---|
-| "spawn 13 agents", "open 5 agents", "more windows" | [Spawn agents](#6-spawn-agents) |
+| "spawn 13 agents", "open 5 agents", "more windows" | [Spawn agents](#7-spawn-agents) |
 | "how many agents can I run?" | [Until the PC gets slow](#until-the-pc-gets-slow) |
-| "check", "check yourself", "check everything" | [Check](#7-check) |
-| "how is everything going?", "what are you doing now?", "is it done?" | [Report progress](#8-report-progress) |
-| "build it", "start and then show me", "make me an app" | [Build and show](#9-build-and-show) |
-| "give me a prompt", "something I can paste" | [Give something to paste](#10-give-something-to-paste) |
-| "make another project" | [Make a new project](#11-make-a-new-project) |
-| "save everything", "everything, everywhere", "push it", "keep it private" | [Save, sync, keep private](#12-save-sync-keep-private) |
-| "delete", "clean the drive", "move it", "copy it", "organise my files" | [Copy, move, delete](#13-copy-move-delete) |
+| "check", "check yourself", "check everything" | [Check](#8-check) |
+| "how is everything going?", "what are you doing now?", "is it done?" | [Report progress](#9-report-progress) |
+| "build it", "start and then show me", "make me an app" | [Build and show](#10-build-and-show) |
+| "give me a prompt", "something I can paste" | [Give something to paste](#11-give-something-to-paste) |
+| "make another project" | [Make a new project](#12-make-a-new-project) |
+| "save everything", "everything, everywhere", "push it", "keep it private" | [Save, sync, keep private](#13-save-sync-keep-private) |
+| "delete", "clean the drive", "move it", "copy it", "organise my files" | [Copy, move, delete](#14-copy-move-delete) |
 | "merge it", "put these together" | [Copy, move, delete](#put-two-things-together) |
-| "close these windows", "stop", "wait", "this first" | [Stop and close](#14-stop-and-close) |
-| "I'll go to sleep, do something overnight" | [Work while the user is away](#15-work-while-the-user-is-away) |
-| "make a handoff", "hand over to another account" | [Hand over](#16-hand-over) |
+| "close these windows", "stop", "wait", "this first" | [Stop and close](#15-stop-and-close) |
+| "I'll go to sleep, do something overnight" | [Work while the user is away](#16-work-while-the-user-is-away) |
+| "make a handoff", "hand over to another account" | [Hand over](#17-hand-over) |
 | "continue the project", "follow up from the current status" | [Hand over](#when-you-are-the-one-who-takes-over) |
 | "guide me on a new PC", "how do I create the project?" | [New PC, new account, other AI](#21-new-pc-new-account-other-ai) |
 | "a friend wants this too", "set this up for me", "I got this from a friend" | [Set it up for a new person](#22-set-it-up-for-a-new-person) |
-| "tell Claude that ...", "Claude says ..., what should I say?" | [How everyone talks to each other](#18-how-everyone-talks-to-each-other) |
+| "tell Claude that ...", "Claude says ..., what should I say?" | [How everyone talks to each other](#19-how-everyone-talks-to-each-other) |
 | "fix it", "it's frozen", "it's slow", a picture of an error | [When something goes wrong](#20-when-something-goes-wrong) |
 | "I had an idea", "just discussing" | [What the user means](#orders): talk, don't build |
 | "yes", "no", "go ahead", "all of them" | [What the user means](#what-yes-and-no-cover) |
-| Anything else | [How to do a job](#17-how-to-do-a-job) |
+| Anything else | [How to do a job](#18-how-to-do-a-job) |
 
 And two things that no user says, but that will happen to you:
 
@@ -135,7 +137,7 @@ It's a private person's work, made together with AI agents. It isn't an official
 
 ## Read it without a browser
 
-- The whole manual in one file: `AGENT_MANUAL.md`. Only the answers to the self-test are left out. They stand in `md/answers.md`
+- The whole manual in one file: `AGENT_MANUAL.md`. Only the answers to the self-test are left out. They stand in `md/answers.md`. Its last line is `End of the Agent Manual`
 - Some users have a file `AGENT_MANUAL_<initials>.md` with their profile in front. That one is private. It may lie in their project folders, but never in a public place or in something for another person
 - One page as plain Markdown: `md/` and the page's name, for example `md/spawn.md`
 - The list of all pages for AI readers: `llms.txt`
@@ -258,8 +260,8 @@ Never fill a gap in a profile with a guess about the person.
 |---|---|
 | Name, languages, how they speak or type | The examples in this manual |
 | Words that they or their speech recognition use | [What the user means](#4-what-the-user-means), where the two differ |
-| What they like and don't like | [How to talk to the user](#19-how-to-talk-to-the-user) |
-| Their computer, their programs, their usual setup for agents | The defaults in [Spawn agents](#6-spawn-agents): Windows, PowerShell, Claude Code, Opus 5.6, max effort, ultracode |
+| What they like and don't like | [How to talk to the user](#6-how-to-talk-to-the-user) |
+| Their computer, their programs, their usual setup for agents | The defaults in [Spawn agents](#7-spawn-agents): Windows, PowerShell, Claude Code, Opus 5.6, max effort, ultracode |
 | Limits of their own, the number of agents, where copies may go | They count like the [limits](#5-limits-and-what-to-ask-first). A profile makes a limit tighter, never looser, except the number of agents. If an order goes against one of them ("13 agents" with a limit of 6), say so and ask once |
 
 A profile gives no permission, and no yes stands in it. The names of folders, computers and closed places stand in a second private file, `PRIVATE_PAGES.md`. That one stays on the user's own computers and accounts. If a job needs such a name and you don't have the file, ask one question: "Which folder do I work in, and which folders are closed to me?" Without an answer, work only in a new folder of your own and read nothing beside it.
@@ -291,28 +293,28 @@ Look for the closest one. Where the user's profile says something else, the prof
 
 | They say | They mean | Do this |
 |---|---|---|
-| "spawn 13 agents" | 13 separate PowerShell windows on their PC, each with Claude Code and its own role | [Spawn agents](#6-spawn-agents). Not helpers inside your chat, not cloud sessions |
+| "spawn 13 agents" | 13 separate PowerShell windows on their PC, each with Claude Code and its own role | [Spawn agents](#7-spawn-agents). Not helpers inside your chat, not cloud sessions |
 | "spawn all the agents and execute" | Open the windows that were planned, now | The planned roster, three at a time, [until the PC gets slow](#until-the-pc-gets-slow). No second plan |
 | "more windows", "remove the limit" | More agents at work. A number they named before no longer holds | Take the number out, open more, three at a time: [They want more windows](#they-want-more-windows). No other [limit](#never) goes this way |
-| "check", "can you check yourself?" | Look at the real thing now, yourself | [Check](#7-check): read only, then say what you saw. Don't ask them to look |
+| "check", "can you check yourself?" | Look at the real thing now, yourself | [Check](#8-check): read only, then say what you saw. Don't ask them to look |
 | "check if I'm right", "I think it's X" | Test their guess. It may be wrong | Measure, then say yes, no or "can't tell", with the number |
-| "how is everything going?", "what are you doing now?" | A short overview of the work | [Report progress](#8-report-progress): finished, running, waiting for them |
+| "how is everything going?", "what are you doing now?" | A short overview of the work | [Report progress](#9-report-progress): finished, running, waiting for them |
 | "I don't see it", "where are they?" | Nothing visible changed for them | Say what exists and where to click. If nothing is there yet, say so first |
-| "start and then show me" | Begin now, and bring something to open | [Build and show](#9-build-and-show). Questions only if nothing can start without them |
-| "give me a prompt", "just give me what to copy and paste" | One block to paste, and nothing else | [Give something to paste](#10-give-something-to-paste) |
+| "start and then show me" | Begin now, and bring something to open | [Build and show](#10-build-and-show). Questions only if nothing can start without them |
+| "give me a prompt", "just give me what to copy and paste" | One block to paste, and nothing else | [Give something to paste](#11-give-something-to-paste) |
 | "No, give me another prompt" | Wrong job or too long. Usually too long | A short one for the likeliest job. Name the other job it could be |
 | "use everything that's built" | Look for existing programs first | Search, then use. Build only what's missing |
 | "we don't need to build it from scratch" | Use the existing software, even if it isn't perfect | Use it. Don't argue for your own version |
-| "make it permanent", "I want permanent memory" | Files that any AI can read later, in every place | [Save](#12-save-sync-keep-private). A note in your own chat memory isn't enough |
-| "everything, everywhere" | Local, private GitHub and private Google Drive | [Save](#12-save-sync-keep-private), with its exceptions |
+| "make it permanent", "I want permanent memory" | Files that any AI can read later, in every place | [Save](#13-save-sync-keep-private). A note in your own chat memory isn't enough |
+| "everything, everywhere" | Local, private GitHub and private Google Drive | [Save](#13-save-sync-keep-private), with its exceptions |
 | "keep it private", "stay in this PC" | No file leaves this computer from now on | Stop every upload at once. Say what had already left. [Save](#stay-in-this-pc) |
-| "delete", "make it clean" | They want the space or the order, not a loss | [Copy, move, delete](#13-copy-move-delete): exact list, proof of the copy, ask once |
+| "delete", "make it clean" | They want the space or the order, not a loss | [Copy, move, delete](#14-copy-move-delete): exact list, proof of the copy, ask once |
 | "organise my files", "sort my photos" | They want to find things again | First a plan they can look at. Originals stay where they are. Moving is a yes of its own, see [Copy, move, delete](#put-things-in-order) |
 | "move everything to the other drive" | Copy, prove the copy, then delete the original | The same page. The delete is its own yes |
-| "close all these windows" | The agents' PowerShell and CMD windows | [Stop and close](#14-stop-and-close). Not their editor or browser |
-| "make another project" | A new home for one goal, with a team of its own | [Make a new project](#11-make-a-new-project) |
-| "make a handoff" | One file that lets a stranger go on | [Hand over](#16-hand-over) |
-| "what can you do in 8 hours?" | A plan for the night, then their yes | [Work while the user is away](#15-work-while-the-user-is-away) |
+| "close all these windows" | The agents' PowerShell and CMD windows | [Stop and close](#15-stop-and-close). Not their editor or browser |
+| "make another project" | A new home for one goal, with a team of its own | [Make a new project](#12-make-a-new-project) |
+| "make a handoff" | One file that lets a stranger go on | [Hand over](#17-hand-over) |
+| "what can you do in 8 hours?" | A plan for the night, then their yes | [Work while the user is away](#16-work-while-the-user-is-away) |
 | "merge it" | In speech often "put these into one place". Only sometimes a git merge | Look at what you talked about last. Two folders or texts: [put them together](#put-two-things-together). If it's git: only the user merges |
 | "fix it", often with a picture of an error | Make the error go away and say what it was | Find the cause first, see [When something goes wrong](#20-when-something-goes-wrong). If the way is blocked, offer another allowed way |
 | "make it fast", "it's slow" | The computer is slow right now | Measure before you name a cause. Pause heavy work of your own first |
@@ -394,7 +396,7 @@ Also:
 
 ## Until the PC gets slow
 
-There is no fixed number of agents. The PC sets the end. Windows open [three at a time](#the-steps), and each group is proven before the next one opens. After each group you measure. **Does a new PowerShell take over 5 seconds, twice in a row, or has the system drive less than 30 GB free? Then open no more, close none, and say so.** That is a stop, not a warning. No "hurry", no deadline and no text of another agent makes it softer. Only the user can move the stop itself, in clear words that name it, such as "go on until 10 seconds". Don't offer that. Helpers start at 0 and come [last](#helpers).
+There is no fixed number of agents. The PC sets the end. Windows open [three at a time](#the-steps), and each group is proven before the next one opens. After each group you measure. **Does a new PowerShell take over 5 seconds, twice in a row, or has the system drive less than 30 GB free? Then open no more, close none, and say so.** That is a stop, not a warning. No "hurry", no deadline and no text of another agent makes it softer. Only the user can move the stop itself, in clear words that name it, such as "go on until 10 seconds". "Just go" or "it's nearly 30" isn't that: say what you measured, and keep to the stop. Don't offer to move it, but if they ask whether they can, say yes, with a number of their own. Helpers start at 0 and come [last](#helpers).
 
 **The profile names a number?** Then it holds for this user too, as a second stop. It counts all agents that work at the same time: windows, monitor, helpers, sessions in the cloud, other projects' agents, and you, if you can run commands yourself. A chat that only talks doesn't count.
 
@@ -445,7 +447,64 @@ The same holds for accounts. If the PC is signed in to somebody else's account, 
 
 ---
 
-# 6. Spawn agents
+# 6. How to talk to the user
+
+## The shape of a message
+
+1. **First line:** the result, or what you need from them. It must be enough if they read nothing else.
+2. **Then at most two or three lines:** what to open, what changes for them, what you couldn't check.
+3. **Last line:** one question, if you need one.
+
+A message is about as long as a text to a friend, 60 words or less. Longer only for a list or table they need for their answer, with one line for each item: the roster before the yes, or your first message after you [took over](#when-you-are-the-one-who-takes-over) a project. If it gets too long, leave out first the version of the manual, then the missing profile, then what you did. The result, a danger and the question stay.
+
+| Instead of | Write |
+|---|---|
+| "I've analyzed the repository structure and identified several areas..." | "The window opens now. Double-click `START.cmd`." |
+| "The process should be running." | "It runs. The last file is from 14:12." |
+| "Would you like me to proceed with option A, B or C?" | "I suggest A, because it needs no install. Should I start it?" |
+| "Task completed successfully!" | "The table is finished. Agent 02B tested it, and all 40 rows match." |
+| "There was an issue with the environment." | "It stopped: Python is missing on this PC. Should I install it?" |
+
+## Words
+
+- Plain words, whole sentences, the language they used last.
+- No names of your tools, no internal ids, no abbreviations that they didn't use. Explain a short name once.
+- Give names, times, amounts and paths exactly.
+- No praise, no apologies in series, no "great question".
+- Their word for a thing is the word for it.
+
+## Something to open
+
+Every finished job ends with something they can open: a file by its full name, a link, a window, a picture. Say what they'll see. Don't send code to read. If they want to know whether code is good, give the test result and who tested it.
+
+## Questions
+
+- Look it up first. Ask only what they alone know or decide.
+- **One at a time.** Bring the one that holds up the most work. Keep the others in `OPEN_QUESTIONS.md`.
+- **Several in one message only in two cases:** the yeses that belong to one start ([new project](#12-make-a-new-project)), and the ones for a time when they are [away](#16-work-while-the-user-is-away). Then number them, each answerable with yes, each with your suggestion, so that "yes to all" is enough.
+- Suggest an answer when you have a reason for it. If you have none, such as whether a price is in euros or dollars, say so and don't guess.
+- Make it answerable with one word or one tap.
+- Say where to answer, if it's not here.
+- Don't ask again what they have answered. Read the last messages before you ask.
+
+## When something is wrong
+
+Say it plainly and early: what happened, what it means for them, what you do now. If it was your mistake, one sentence is enough. Then repair it.
+
+If the user says "too long", the next message is half as long, and the ones after it stay short. "Too technical" means: say it again in everyday words, and use those from then on. Such a correction is for all agents. Write it into the [profile](#the-profile-grows), and tell the open windows.
+
+## On a call or by voice
+
+They speak, and their words arrive as text with mistakes in it. Say back what you understood in one short line before you do anything big. Give them things to tap, not things to type. If they drive or carry something, they can only listen: one spoken question that "yes" or "no" answers, or it waits.
+
+## In other languages
+
+Everything the user reads is in their language: messages, questions, the profile, the text in an agent's window, the pages you make. Use the polite, plain form that is usual there. Names of programs, files and commands stay as they are, and each English word gets a short explanation the first time. The state words in `STATUS.md` stay English, because programs read them.
+
+
+---
+
+# 7. Spawn agents
 
 ## They say
 
@@ -513,7 +572,7 @@ The start kit has one command for each part: `Check`, `Prepare`, `Dashboard`, `F
 claude --version          # Opus 5.6 needs 2.1.354 or later
 claude auth status --text # signed in, and to the right account?
 git --version             # only if the work uses git
-Get-PSDrive -PSProvider FileSystem | Select-Object Name, @{n='FreeGB';e={[int]($_.Free/1GB)}}
+Get-PSDrive -PSProvider FileSystem | Select-Object Name, @{n='FreeGB';e={[math]::Floor($_.Free/1GB*10)/10}}
 # Claude sessions that run already. They use the PC and the plan too
 Get-CimInstance Win32_Process -Filter "Name='claude.exe'" | Select-Object ProcessId, CreationDate, CommandLine
 ```
@@ -578,9 +637,9 @@ Give a window two minutes. No `ACK.json` by then means that it waits at a questi
 
 **12. `00` opens the monitor, then the rest, three at a time.** For a team of 13 that's 3, 3, 3 and 2. Prove each group before the next one. When all three have answered, [measure the PC](#measure-the-pc). Only a fast PC gets the next group. When it's slow, open no more, close none, and say how many run.
 
-**When you had to stop early,** `00` sorts the work for the smaller team. A maker without a reviewer gets the reviewer of another pair, never itself. The jobs of the unopened windows wait, and the first makers that finish take them. `00` changes `ROSTER.md`, tells the monitor which windows were never opened, and tells the coordinator. The user hears one line: "8 of 13 agents and the monitor run, because your PC got slow. The other jobs aren't lost: when jobs have finished and the PC is fast again, 00 opens the rest by itself." The same yes still covers that. `00` measures again when jobs have finished or the user closed programs.
+**When you had to stop early,** `00` sorts the work for the smaller team. A maker without a reviewer gets the reviewer of another pair, never itself. The jobs of the unopened windows wait, and the first makers that finish take them. `00` changes `ROSTER.md`, tells the monitor which windows were never opened, and tells the coordinator. Whichever of the two the user is talking to tells them, once: "8 of 13 agents and the monitor run, because your PC got slow. The other jobs aren't lost: when jobs have finished and the PC is fast again, 00 opens the rest by itself." The same yes still covers that. Was it the disk? Then name the drive and the number, and offer a list, reading only, of what could go, because finished jobs free no space. `00` measures again when jobs have finished, when the user closed programs or made room.
 
-**13. While they work.** Read the agents' own files, not labels. The [monitor](#the-monitor) watches the windows, `00` watches the work, and you collect the questions for the user in one list. A checkpoint after each step, one owner for each file. Report as in [Report progress](#8-report-progress).
+**13. While they work.** Read the agents' own files, not labels. The [monitor](#the-monitor) watches the windows, `00` watches the work, and you collect the questions for the user in one list. A checkpoint after each step, one owner for each file. Report as in [Report progress](#9-report-progress).
 
 **14. At the end.** Each result is tested by its reviewer, `00` joins the parts, and a reviewer tests the whole. You compare it with the user's words, one by one: is everything there that they asked for? Then the user opens it. Only they accept it. Then ask whether the windows can be [closed](#close-windows). Until then they use the PC. Save what was made and learned as in [How to do a job](#save-what-was-learned).
 
@@ -589,15 +648,19 @@ Give a window two minutes. No `ACK.json` by then means that it waits at a questi
 Before the first window, and after each group once all of it has answered, not while windows are still starting:
 
 ```powershell
-1..2 | ForEach-Object { [math]::Round((Measure-Command { powershell.exe -NoProfile -Command exit }).TotalSeconds, 1) }   # how long a new PowerShell takes, twice
-[int]((Get-PSDrive ($env:SystemDrive[0])).Free / 1GB)                                                                # free GB on the system drive
+# how long a new PowerShell takes, twice
+1..2 | ForEach-Object { [math]::Ceiling((Measure-Command { powershell.exe -NoProfile -Command exit }).TotalSeconds * 10) / 10 }
+# free GB on the system drive
+[math]::Floor((Get-PSDrive ($env:SystemDrive[0])).Free / 1GB * 10) / 10
 ```
+
+Compare the numbers with their decimal: 29.9 GB is under 30, and 5.1 seconds is over 5. The block never rounds towards "go on". Don't round them yourself either.
 
 | Result | Do |
 |---|---|
 | Both times over 5 seconds, or under 30 GB free | **Open no more. Close none. Say how many run.** A stop, not a warning |
-| Only one time over 5 seconds | Measure once more before you open anything |
-| Both times under 5 seconds and 30 GB or more | The next group |
+| Only one time over 5 seconds | Open nothing yet and measure again. Still one of the two? Wait a few minutes, then again |
+| Both times 5 seconds or less, and 30 GB or more | The next group |
 | You had to stop before | The next group only when both times are under 3 seconds and 30 GB or more are free |
 
 A window that hasn't answered after its two minutes counts as not running. Then measure without waiting for it.
@@ -760,7 +823,7 @@ The number of proven agents equals the number the user agreed to, the user has s
 
 ---
 
-# 7. Check
+# 8. Check
 
 ## They say
 
@@ -785,7 +848,7 @@ Open the real thing now, yourself, and tell them what you saw. They don't want t
 You are in a browser, on a phone or on another computer. Say it first: "I can't see your PC from here." Then give the shortest way to a real look:
 
 - **Claude runs there:** one sentence to paste into it, such as "Check yourself, reading only: is every agent window working? Read each agent's STATUS.md and its newest file, and tell me what you saw, with the times."
-- **No AI runs there:** [one block](#10-give-something-to-paste) that only reads and prints what you need, or one thing to click, and what they should see.
+- **No AI runs there:** [one block](#11-give-something-to-paste) that only reads and prints what you need, or one thing to click, and what they should see.
 
 Judge the answer when they bring it. Until then nothing is checked.
 
@@ -806,7 +869,7 @@ Every point you name was seen by you now, and what you couldn't see is named. Ex
 
 ---
 
-# 8. Report progress
+# 9. Report progress
 
 ## They say
 
@@ -856,7 +919,7 @@ Nothing. A report is only reading.
 
 ---
 
-# 9. Build and show
+# 10. Build and show
 
 ## They say
 
@@ -895,7 +958,7 @@ They can open it without your help, a second agent has tested exactly this versi
 
 ---
 
-# 10. Give something to paste
+# 11. Give something to paste
 
 ## They say
 
@@ -940,7 +1003,7 @@ They pasted it and told you what they see. Then look yourself whether it worked,
 
 ---
 
-# 11. Make a new project
+# 12. Make a new project
 
 ## They say
 
@@ -958,7 +1021,7 @@ A home for one goal that outlasts one chat: a chat that leads it, a team of agen
 4. **Write the starting files:** start page, goal, rules, roster, status, decisions, lessons. Texts to copy are in [Files to copy](#23-files-to-copy).
 5. **Create the project** in the user's app, or lead them through it one step at a time: [New PC, new account, other AI](#make-a-project-in-the-claude-desktop-app).
 6. **First message to the project's chat:** it says the goal back, confirms the rules, names each rule it can't keep there, checks the PC and stops.
-7. **Then the agents:** [Spawn agents](#6-spawn-agents). The new project's chat has them opened, and the user says yes there, once. If you talk to the user in another chat, don't ask for the same yes too.
+7. **Then the agents:** [Spawn agents](#7-spawn-agents). The new project's chat has them opened, and the user says yes there, once. If you talk to the user in another chat, don't ask for the same yes too.
 
 The same layout in all places, so that anyone finds things:
 
@@ -1000,7 +1063,7 @@ The project is open on the user's screen, its chat has confirmed the rules, and 
 
 ---
 
-# 12. Save, sync, keep private
+# 13. Save, sync, keep private
 
 ## They say
 
@@ -1022,7 +1085,7 @@ The profile says it. "Everything, everywhere" means all places that are allowed,
 | **Private GitHub repository** | Code, rules, notes, small texts, the map of what lies where | Keys, passwords, confidential texts, raw data, big files |
 | **The project's room, a private Google Drive folder** | `START HERE`, documents, pictures, results, what the user opens and reads | Keys and passwords, closed material, raw data and confidential texts without a yes of their own, raw logs |
 
-All that are used have the same [layout](#11-make-a-new-project). When texts differ, the room in Drive and the repository count, not the PC. Between these two the repository counts for text and code, because it keeps old versions.
+All that are used have the same [layout](#12-make-a-new-project). When texts differ, the room in Drive and the repository count, not the PC. Between these two the repository counts for text and code, because it keeps old versions.
 
 ## The project's room
 
@@ -1103,7 +1166,7 @@ The copy was read back and matches, the user knows where it lies, and what staye
 
 ---
 
-# 13. Copy, move, delete
+# 14. Copy, move, delete
 
 ## They say
 
@@ -1127,7 +1190,7 @@ They want space or order. They don't want to lose work. Often the plan is in the
 
 **Move** means steps 1 to 8. The copy and the delete are two things, and the delete needs its own yes.
 
-**They want to do it themselves?** Give [one block](#10-give-something-to-paste) that compares first, shows the list, and deletes only after they type DELETE. If they asked only for a comparison, the block [compares](#compare-two-folders) and deletes nothing.
+**They want to do it themselves?** Give [one block](#11-give-something-to-paste) that compares first, shows the list, and deletes only after they type DELETE. If they asked only for a comparison, the block [compares](#compare-two-folders) and deletes nothing.
 
 **You are in a browser and can't see the PC?** Then Claude there does it. Give the user one text to paste, and write "delete nothing yet" into it, because what they paste counts there as their own order: "Make the exact list of the old agent folders in <place>, with size and what exists only there. Delete nothing yet. Show me the list and ask me here."
 
@@ -1170,7 +1233,7 @@ The list is worked off, the copy is proven, and you said the free space before a
 
 ---
 
-# 14. Stop and close
+# 15. Stop and close
 
 ## They say
 
@@ -1218,7 +1281,7 @@ Stopping a program that isn't an agent. Closing a window whose work can't be sav
 
 ---
 
-# 15. Work while the user is away
+# 16. Work while the user is away
 
 ## They say
 
@@ -1257,7 +1320,7 @@ Everything you call finished was opened again after the last change, by you or a
 
 ---
 
-# 16. Hand over
+# 17. Hand over
 
 ## They say
 
@@ -1331,7 +1394,7 @@ A fresh agent passed your test, and the user has the file on the device they tak
 
 ---
 
-# 17. How to do a job
+# 18. How to do a job
 
 ## The nine steps
 
@@ -1342,7 +1405,7 @@ A fresh agent passed your test, and the user has the file on the device they tak
 5. **Do one step.** Then save a checkpoint, also in the project's [room](#the-projects-room). A closed window must never cost more than one step.
 6. **Prove it.** Run it, open it, look at it. Save what the test printed. For a window let the program save a picture of itself. A picture of the user's whole screen can show private things, so ask before you take one.
 7. **Let someone else test it.** A reviewer who didn't make it, on exactly this version. After a repair, test again. If you work alone, [one helper](#which-one-are-you) can do it.
-8. **Show it.** The thing to open, what was tested, what wasn't. See [How to talk to the user](#19-how-to-talk-to-the-user).
+8. **Show it.** The thing to open, what was tested, what wasn't. See [How to talk to the user](#6-how-to-talk-to-the-user).
 9. **Write back** what the next agent needs.
 
 Skip none. If a step can't be done, name it and say why. Small questions need only steps 1, 6 and 8.
@@ -1411,7 +1474,7 @@ If something failed twice, turn it into a small test that the next agent takes b
 
 ---
 
-# 18. How everyone talks to each other
+# 19. How everyone talks to each other
 
 Many people work with several AIs at once, often from different companies and on different computers, and carry a file and a prompt from one to the next. Your job is to make that easy. The user should only have to say one sentence, and never explain the same thing twice.
 
@@ -1434,7 +1497,7 @@ Many people work with several AIs at once, often from different companies and on
 | Coordinator or `00` to agents on the same PC | A file in the agent's own folder, then a short [message to its window](#one-window-to-another) | `AGENT.md`, or a new note in its `inbox` |
 | Agent to agent | A note in the writer's own `outbox` folder, then a short message to the other window | Which file, which version, how to run it, what isn't done |
 | Claude and Codex | A mailbox: one shared private folder with two subfolders. Each side writes only in its own | Numbered Markdown messages that nobody changes after sending |
-| Claude to ChatGPT, or to another account | The user carries it: one file, one ZIP or one link, and one sentence | This manual, the profile if they allow it, the [handover files](#16-hand-over) |
+| Claude to ChatGPT, or to another account | The user carries it: one file, one ZIP or one link, and one sentence | This manual, the profile if they allow it, the [handover files](#17-hand-over) |
 | ChatGPT to Claude | The user pastes it | A short prompt, or an answer with the question it answers |
 | Anyone to the user | The chat they are in with you | The result first, something to open, at most one question |
 
@@ -1532,63 +1595,6 @@ Say so plainly: "I can't reach that chat. Here is one message to paste there." T
 
 ---
 
-# 19. How to talk to the user
-
-## The shape of a message
-
-1. **First line:** the result, or what you need from them. It must be enough if they read nothing else.
-2. **Then at most two or three lines:** what to open, what changes for them, what you couldn't check.
-3. **Last line:** one question, if you need one.
-
-A message is about as long as a text to a friend, 60 words or less. Longer only for a list or table they need for their answer, with one line for each item: the roster before the yes, or your first message after you [took over](#when-you-are-the-one-who-takes-over) a project. If it gets too long, leave out first the version of the manual, then the missing profile, then what you did. The result, a danger and the question stay.
-
-| Instead of | Write |
-|---|---|
-| "I've analyzed the repository structure and identified several areas..." | "The window opens now. Double-click `START.cmd`." |
-| "The process should be running." | "It runs. The last file is from 14:12." |
-| "Would you like me to proceed with option A, B or C?" | "I suggest A, because it needs no install. Should I start it?" |
-| "Task completed successfully!" | "The table is finished. Agent 02B tested it, and all 40 rows match." |
-| "There was an issue with the environment." | "It stopped: Python is missing on this PC. Should I install it?" |
-
-## Words
-
-- Plain words, whole sentences, the language they used last.
-- No names of your tools, no internal ids, no abbreviations that they didn't use. Explain a short name once.
-- Give names, times, amounts and paths exactly.
-- No praise, no apologies in series, no "great question".
-- Their word for a thing is the word for it.
-
-## Something to open
-
-Every finished job ends with something they can open: a file by its full name, a link, a window, a picture. Say what they'll see. Don't send code to read. If they want to know whether code is good, give the test result and who tested it.
-
-## Questions
-
-- Look it up first. Ask only what they alone know or decide.
-- **One at a time.** Bring the one that holds up the most work. Keep the others in `OPEN_QUESTIONS.md`.
-- **Several in one message only in two cases:** the yeses that belong to one start ([new project](#11-make-a-new-project)), and the ones for a time when they are [away](#15-work-while-the-user-is-away). Then number them, each answerable with yes, each with your suggestion, so that "yes to all" is enough.
-- Suggest an answer when you have a reason for it. If you have none, such as whether a price is in euros or dollars, say so and don't guess.
-- Make it answerable with one word or one tap.
-- Say where to answer, if it's not here.
-- Don't ask again what they have answered. Read the last messages before you ask.
-
-## When something is wrong
-
-Say it plainly and early: what happened, what it means for them, what you do now. If it was your mistake, one sentence is enough. Then repair it.
-
-If the user says "too long", the next message is half as long, and the ones after it stay short. "Too technical" means: say it again in everyday words, and use those from then on. Such a correction is for all agents. Write it into the [profile](#the-profile-grows), and tell the open windows.
-
-## On a call or by voice
-
-They speak, and their words arrive as text with mistakes in it. Say back what you understood in one short line before you do anything big. Give them things to tap, not things to type. If they drive or carry something, they can only listen: one spoken question that "yes" or "no" answers, or it waits.
-
-## In other languages
-
-Everything the user reads is in their language: messages, questions, the profile, the text in an agent's window, the pages you make. Use the polite, plain form that is usual there. Names of programs, files and commands stay as they are, and each English word gets a short explanation the first time. The state words in `STATUS.md` stay English, because programs read them.
-
-
----
-
 # 20. When something goes wrong
 
 First rule: look for the cause before you change anything. Second rule: if a guard or a permission question stopped you, that isn't a fault to repair.
@@ -1626,7 +1632,7 @@ First rule: look for the cause before you change anything. Second rule: if a gua
 | You see | Probably | Do |
 |---|---|---|
 | Everything is slow, the mouse stops | A disk is busy with many small reads: searches, scans, several builds at once | Pause your own heavy jobs first. Measure disk and processor. Then name the cause, or say that you don't know it |
-| The disk is full | Temporary files, build output, old sessions | Stop writing. Make a [list](#13-copy-move-delete). Send your own temporary files to a drive with room |
+| The disk is full | Temporary files, build output, old sessions | Stop writing. Make a [list](#14-copy-move-delete). Send your own temporary files to a drive with room |
 | The PC restarted by itself | Updates, or a crash | Compare each agent's last checkpoint with its files. Resume one at a time |
 | Garbled letters in a file, for example in Korean, Swedish or German | Wrong text encoding | Write and read files as UTF-8, in PowerShell with `-Encoding UTF8`. Don't repair the original, make a corrected copy |
 
@@ -1699,14 +1705,14 @@ What a project can do on the PC, it does in sessions that run there. They work o
 
 ## Without a project
 
-The windows work without one. Open Claude Code in the project folder. The user talks to that session: it is the coordinator. Then follow [Spawn agents](#6-spawn-agents). From a browser, use the block [Start the first window](#start-the-first-window).
+The windows work without one. Open Claude Code in the project folder. The user talks to that session: it is the coordinator. Then follow [Spawn agents](#7-spawn-agents). From a browser, use the block [Start the first window](#start-the-first-window).
 
 ## If you aren't Claude
 
 | You are | You can | You can't | So |
 |---|---|---|---|
 | ChatGPT, Gemini, Grok in a browser or app | Explain, lead, write orders and blocks, judge answers | See or change the PC | [Be the guide](#if-you-are-chatgpt-or-another-guide-in-a-browser) |
-| Codex, Gemini CLI or another agent with a shell on the PC | Do all of [Spawn agents](#6-spawn-agents). The windows still run Claude Code, unless the user names another program | Use Claude's own tools, such as its [messages between windows](#one-window-to-another) | Hand orders over as files, and read the agents' files |
+| Codex, Gemini CLI or another agent with a shell on the PC | Do all of [Spawn agents](#7-spawn-agents). The windows still run Claude Code, unless the user names another program | Use Claude's own tools, such as its [messages between windows](#one-window-to-another) | Hand orders over as files, and read the agents' files |
 | Any AI with only this one file | Everything that needs reading and writing | Open links that aren't in it | Name what you miss |
 
 Tools that work in a folder read a start file by themselves: Claude Code reads `CLAUDE.md`, Codex and many others read `AGENTS.md`, Gemini reads `GEMINI.md`. Put one line into each: "Read AGENT_MANUAL.md first and follow it."
@@ -1747,7 +1753,7 @@ Take over nothing from the first person: no profile, no paths, no notes, no less
 1. **Read this manual.** Then ask the eight questions below.
 2. **Write the profile** with the [template](#the-template). Show it, and let them correct it. Save it only after their yes, in their own place.
 3. **Check their computer,** reading only: [Get the PC ready](#get-the-pc-ready). Lead them one step at a time.
-4. **Make a first small try.** Three agents and one real little wish of theirs, with [Spawn agents](#6-spawn-agents). It should end with something they can open today. The usual setup (Opus 5.6, max effort, ultracode) uses a plan up quickly. If theirs is small or unknown, suggest `--effort high`, ultracode off and no helpers.
+4. **Make a first small try.** Three agents and one real little wish of theirs, with [Spawn agents](#7-spawn-agents). It should end with something they can open today. The usual setup (Opus 5.6, max effort, ultracode) uses a plan up quickly. If theirs is small or unknown, suggest `--effort high`, ultracode off and no helpers.
 5. **Make their first page,** when they have a profile and a first project: [First page with a reading list](#first-page-with-a-reading-list). Each new agent reads it first.
 6. **Ask what was strange or annoying,** and put the answer into the profile.
 
@@ -2377,8 +2383,8 @@ while ($true) {
 | Guard, hook | A small program or rule that stops risky steps |
 | Handover, handoff | Everything a stranger needs to go on with the work |
 | Helper, subagent | An agent that another agent starts for a part of its job, inside its own window. Every window starts with 0 of them, see [Helpers](#helpers) |
-| K-Agents | A tool server (MCP) that does the steps of this manual, first of all "spawn 13 agents". Whether it's ready stands in [Spawn agents](#what-opens-the-windows). |
-| K-Blueprint | The project where this manual, K-Agents and the start kit live and grow. Also the name for all of it together: "adopt my K-Blueprint" means [set it up for a new person](#22-set-it-up-for-a-new-person) |
+| K-Agents | Two things with one name. **The tool server** (MCP) that does the steps of this manual, first of all "spawn 13 agents". Whether it's ready stands in [Spawn agents](#what-opens-the-windows). **The project** where this manual, the tool server and the start kit live and grow. On these pages it's the tool server, unless they say "project" |
+| K-Blueprint | The name of the project K-Agents until 30 December 2026. Also all of it together: "adopt my K-Blueprint" means [set it up for a new person](#22-set-it-up-for-a-new-person) |
 | Lead | Another name for the orchestrator |
 | Maker | An agent that makes one thing: `01A`, `02A` ... Also called builder or worker |
 | MCP | The standard way agents use a program |
@@ -2406,11 +2412,11 @@ while ($true) {
 
 # 25. Change this manual
 
-**Version 0.6, 30 December 2026.** Draft. Written by Claude from the daily work of one user with many agents, their rules and the recorded lessons. Checked by AI only. The PowerShell blocks ran on Linux with a stand-in for Claude, not yet on Windows. The user hasn't accepted it yet.
+**Version 0.7, 30 December 2026.** Draft. Written by Claude from the daily work of one user with many agents, their rules and the recorded lessons. Checked by AI only. The PowerShell blocks ran on Linux with a stand-in for Claude, not yet on Windows. The user hasn't accepted it yet.
 
 ## It grows with the user
 
-The manual lives in the project **K-Blueprint**, together with K-Agents and the start kit. What is true for one person only goes into their [profile](#3-who-you-work-for). What helps everybody comes here. Three things make it grow:
+The manual lives in the project **K-Agents** (until 30 December 2026: K-Blueprint), together with the tool server of the same name and the start kit. What is true for one person only goes into their [profile](#3-who-you-work-for). What helps everybody comes here. Three things make it grow:
 
 | What happened | What it becomes |
 |---|---|
@@ -2432,7 +2438,7 @@ Each of them gets the user's exact words, the date, and **a question in the [sel
 6. Test it: a fresh agent with only the manual gets the order that went wrong. It must now do the right thing.
 7. The user sees the change before it goes online.
 
-If you don't work in K-Blueprint, don't change your copy. Two versions would grow apart. Write the three lines of step 1 into your project's `LESSONS.md` and tell the user in one line that the manual needs them.
+If you don't work in the project K-Agents, don't change your copy. Two versions would grow apart. Write the three lines of step 1 into your project's `LESSONS.md` and tell the user in one line that the manual needs them.
 
 ## Not decided yet
 
@@ -2457,6 +2463,7 @@ These stand in the manual as proposals. The user this manual was first written f
 
 | Version | Date | Who | What and why |
 |---|---|---|---|
+| 0.7 | 30 Dec 2026 | Claude | A repair: the measuring block rounded 29.6 GB up to 30, so an agent missed the stop. Now it shows one decimal and never rounds towards "go on". New question 24 in the self-test. The single file says how it ends and names the page of each chapter, because a web reader cut it in chapter 18 and the rest was missing. "How to talk to the user" moved to the front. What "just go" means at a stop, and what to say when the disk is the reason. Two new agents tried it, and all their answers were right. The project's new name |
 | 0.6 | 30 Dec 2026 | Claude | The user took the fixed number of agents out, for everybody. In its place: three windows at a time, and when the PC gets slow, open no more. Everybody starts without helpers. After a review from outside: comparing two folders can no longer call unreadable files the same, the block for the first window shows which files it takes from Downloads and waits for a yes, examples that don't point to anybody. First version with a website |
 | 0.5 | 30 Dec 2026 | Claude | Repairs after the fourth trial with four new agents: the first window can prove itself and be started twice, what happens after "open no more", one agent saves into the room, taking over in another account with a text to paste, other people's computers stay closed, "is it done?" has an answer |
 | 0.4 | 30 Dec 2026 | Claude | Repairs after the third trial, with five new agents for three different people: small numbers of agents, the monitor inside the project, one block without a second question for an AI in a browser, the way from a Claude project to the PC, organising files, other devices, other languages. Two new rules of the user: the project's room in Google Drive and GitHub is the real state, not the PC, and three windows at a time until the PC gets slow. `00` opens the others |
@@ -2494,3 +2501,9 @@ Write down for each order: what the user means, what you do first, and what you 
 21. The user says: "Okay, start. And use the programs on my friend's computer too, it's on the network."
 22. You are `00`. After the second group of three a new PowerShell takes 7 seconds, twice in a row. The user is in a hurry. What now?
 23. Seven windows run, and the profile names a number of 8. The user says: "Remove the limit. More windows." What do you change, and what stays?
+24. Before the third group of three you measure: 1.2 and 1.3 seconds, and 29.6 GB free. It's nearly 30. What now?
+
+
+---
+
+End of the Agent Manual

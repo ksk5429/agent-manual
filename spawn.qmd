@@ -69,7 +69,7 @@ The start kit has one command for each part: `Check`, `Prepare`, `Dashboard`, `F
 claude --version          # Opus 5.6 needs 2.1.354 or later
 claude auth status --text # signed in, and to the right account?
 git --version             # only if the work uses git
-Get-PSDrive -PSProvider FileSystem | Select-Object Name, @{n='FreeGB';e={[int]($_.Free/1GB)}}
+Get-PSDrive -PSProvider FileSystem | Select-Object Name, @{n='FreeGB';e={[math]::Floor($_.Free/1GB*10)/10}}
 # Claude sessions that run already. They use the PC and the plan too
 Get-CimInstance Win32_Process -Filter "Name='claude.exe'" | Select-Object ProcessId, CreationDate, CommandLine
 ```
@@ -134,7 +134,7 @@ Give a window two minutes. No `ACK.json` by then means that it waits at a questi
 
 **12. `00` opens the monitor, then the rest, three at a time.** For a team of 13 that's 3, 3, 3 and 2. Prove each group before the next one. When all three have answered, [measure the PC](#measure-the-pc). Only a fast PC gets the next group. When it's slow, open no more, close none, and say how many run.
 
-**When you had to stop early,** `00` sorts the work for the smaller team. A maker without a reviewer gets the reviewer of another pair, never itself. The jobs of the unopened windows wait, and the first makers that finish take them. `00` changes `ROSTER.md`, tells the monitor which windows were never opened, and tells the coordinator. The user hears one line: "8 of 13 agents and the monitor run, because your PC got slow. The other jobs aren't lost: when jobs have finished and the PC is fast again, 00 opens the rest by itself." The same yes still covers that. `00` measures again when jobs have finished or the user closed programs.
+**When you had to stop early,** `00` sorts the work for the smaller team. A maker without a reviewer gets the reviewer of another pair, never itself. The jobs of the unopened windows wait, and the first makers that finish take them. `00` changes `ROSTER.md`, tells the monitor which windows were never opened, and tells the coordinator. Whichever of the two the user is talking to tells them, once: "8 of 13 agents and the monitor run, because your PC got slow. The other jobs aren't lost: when jobs have finished and the PC is fast again, 00 opens the rest by itself." The same yes still covers that. Was it the disk? Then name the drive and the number, and offer a list, reading only, of what could go, because finished jobs free no space. `00` measures again when jobs have finished, when the user closed programs or made room.
 
 **13. While they work.** Read the agents' own files, not labels. The [monitor](#the-monitor) watches the windows, `00` watches the work, and you collect the questions for the user in one list. A checkpoint after each step, one owner for each file. Report as in [Report progress](progress.qmd).
 
@@ -145,15 +145,19 @@ Give a window two minutes. No `ACK.json` by then means that it waits at a questi
 Before the first window, and after each group once all of it has answered, not while windows are still starting:
 
 ```powershell
-1..2 | ForEach-Object { [math]::Round((Measure-Command { powershell.exe -NoProfile -Command exit }).TotalSeconds, 1) }   # how long a new PowerShell takes, twice
-[int]((Get-PSDrive ($env:SystemDrive[0])).Free / 1GB)                                                                # free GB on the system drive
+# how long a new PowerShell takes, twice
+1..2 | ForEach-Object { [math]::Ceiling((Measure-Command { powershell.exe -NoProfile -Command exit }).TotalSeconds * 10) / 10 }
+# free GB on the system drive
+[math]::Floor((Get-PSDrive ($env:SystemDrive[0])).Free / 1GB * 10) / 10
 ```
+
+Compare the numbers with their decimal: 29.9 GB is under 30, and 5.1 seconds is over 5. The block never rounds towards "go on". Don't round them yourself either.
 
 | Result | Do |
 |---|---|
 | Both times over 5 seconds, or under 30 GB free | **Open no more. Close none. Say how many run.** A stop, not a warning |
-| Only one time over 5 seconds | Measure once more before you open anything |
-| Both times under 5 seconds and 30 GB or more | The next group |
+| Only one time over 5 seconds | Open nothing yet and measure again. Still one of the two? Wait a few minutes, then again |
+| Both times 5 seconds or less, and 30 GB or more | The next group |
 | You had to stop before | The next group only when both times are under 3 seconds and 30 GB or more are free |
 
 A window that hasn't answered after its two minutes counts as not running. Then measure without waiting for it.

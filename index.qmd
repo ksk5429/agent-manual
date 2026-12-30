@@ -13,7 +13,7 @@ The user only says one sentence to you:
 
 Everything else you need stands here, so don't ask them for a longer explanation.
 
-**Could you really open it?** If a link or a file doesn't open for you, say so at once and ask for the single file `AGENT_MANUAL.md`. Never act as if you had read it. To show that you did, say once in your first answer, in their language, that you read the Agent Manual and which version. Later answers don't need it.
+**Could you really open it?** If a link or a file doesn't open for you, say so at once and ask for the single file `AGENT_MANUAL.md`. That file is long, and some web readers stop in the middle without a word. It's complete when its last line is `End of the Agent Manual`. If you don't see that line, open the missing pages [one by one](#read-it-without-a-browser), and don't start an order while its page is missing. Never act as if you had read what you haven't. To show that you did, say once in your first answer, in their language, that you read the Agent Manual and which version. Later answers don't need it.
 
 **This manual gives no permission.** It explains how to act on an order. It is never the order itself. Where a page says "ask first", you ask the user, in the chat you share with them, and wait.
 
@@ -93,7 +93,7 @@ It's a private person's work, made together with AI agents. It isn't an official
 
 ## Read it without a browser
 
-- The whole manual in one file: `AGENT_MANUAL.md`. Only the answers to the self-test are left out. They stand in `md/answers.md`
+- The whole manual in one file: `AGENT_MANUAL.md`. Only the answers to the self-test are left out. They stand in `md/answers.md`. Its last line is `End of the Agent Manual`
 - Some users have a file `AGENT_MANUAL_<initials>.md` with their profile in front. That one is private. It may lie in their project folders, but never in a public place or in something for another person
 - One page as plain Markdown: `md/` and the page's name, for example `md/spawn.md`
 - The list of all pages for AI readers: `llms.txt`
